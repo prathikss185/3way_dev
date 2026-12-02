@@ -1,0 +1,9 @@
+Thumbs.db
+.DS_Store
+*.url
+*.psd
+.env
+node_modules/
+finalimagestoupload/
+images_directories/
+originals/

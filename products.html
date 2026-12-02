@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products — 3Way Exports</title>
+<meta name="description" content="Browse product categories traded by 3Way Exports: construction materials, spices, eco-friendly products and general exports.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{--primary:#152D50;--accent:#55A9D6;--bg:#fff;--soft:#F2F6FA;--text:#152D50;--muted:#596C7B;--line:#dde5ec;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1a2b;--soft:#112238;--text:#eef3f8;--muted:#a3b3c2;--line:#25384f;--card:#142840}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:var(--primary);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.lg{height:46px;width:auto;display:block;background:#fff;padding:4px 10px;border-radius:4px}
+.links{display:flex;gap:24px;font-size:14px;font-weight:500}.links a{opacity:.85}.links a:hover{opacity:1}
+.btn{display:inline-block;padding:12px 22px;border-radius:4px;font:600 14px Inter;background:var(--accent);color:#08213a}
+.top{background:var(--primary);color:#fff;padding:72px 0 56px}
+.top span{font:600 12px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.top h1{font-size:clamp(36px,6vw,68px);font-weight:800;margin:12px 0 14px}.top p{max-width:56ch;opacity:.85;margin:0}
+.menu{position:sticky;top:76px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
+.menu .wrap{display:flex;gap:6px;overflow-x:auto}
+.menu a{white-space:nowrap;padding:16px 18px;font:600 14px Inter;color:var(--muted);border-bottom:3px solid transparent}
+.menu a:hover,.menu a.on{color:var(--text);border-color:var(--accent)}
+section{padding:64px 0 24px}section h2{font-size:clamp(28px,4vw,44px);font-weight:800}
+.intro{color:var(--muted);max-width:60ch;margin:10px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.im{aspect-ratio:4/3;background:linear-gradient(135deg,#2a5a8a,#55A9D6);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff;font:700 15px Manrope;text-align:center;padding:12px}
+.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .im img{transform:scale(1.07)}
+.card div.b{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px;flex:1}
+.card a{font:600 13px Inter;color:var(--accent);margin-top:8px}
+.note{background:var(--soft);padding:22px;border-radius:6px;color:var(--muted)}
+footer{background:#0d1d36;color:#fff;margin-top:72px;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+footer a{opacity:.85;margin-right:16px}
+@media(max-width:800px){.links{display:none}.top{padding:48px 0 36px}}
+.ph{padding:0;border:0;border-radius:6px;overflow:hidden;aspect-ratio:4/3;cursor:zoom-in;background:var(--soft)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.ph:hover img{transform:scale(1.07)}
+.note{display:none}section p.cta{margin:24px 0 0}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(5,15,30,.92);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}#lb[hidden]{display:none}#lb img{max-width:100%;max-height:100%;border-radius:4px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a href="index.html"><img class="lg" src="images/3wayexportslogo.webp" alt="3Way Exports"></a>
+<nav class="links"><a href="index.html">Home</a><a href="index.html#about">About Us</a><a href="index.html#services">Our Services</a><a href="products.html">Products</a><a href="index.html#journey">Our Journey</a><a href="index.html#global">Global Presence</a></nav>
+<a class="btn" href="index.html#contact">Contact Us</a>
+</div></header>
+
+<div class="top"><div class="wrap"><span>Products</span><h1>Everything we trade.</h1><p>Browse our categories. We trade across many product categories — if you don't see what you need, ask us.</p></div></div>
+<nav class="menu" id="menu" aria-label="Categories"><div class="wrap"></div></nav>
+<main class="wrap" id="cats"></main>
+
+<footer><div class="wrap"><span>© 2026 3Way Exports. All rights reserved.</span><span><a href="index.html">Home</a><a href="index.html#contact">Contact</a><a href="mailto:3wayexports@gmail.com">3wayexports@gmail.com</a></span></div></footer>
+
+<div id="lb" hidden><img alt="Enlarged photo"></div>
+<script src="products-data.js"></script>
+<script>
+/* Categories and photos are found automatically from the folders inside images/products/ (see update-products.bat).
+   Optional below: nicer display names, intro text and order. A folder not listed here still appears, named from its folder name. */
+const NAMES={construction:'Construction Materials',spices:'Spices',seafood:'Seafood',vegetablesfruitsflowers:'Vegetables & Fruits',vegetablesfruits:'Vegetables & Fruits',flowers:'Flowers',general:'General Exports',eco:'Eco-Friendly Products'};
+const INTRO={construction:'Materials for construction and infrastructure projects.',spices:'Whole and ground spices from India.',general:'We can source and supply many other categories on request.',eco:'Sustainable, recyclable and bamboo-based goods.'};
+const ORDER=['construction','spices','seafood','vegetablesfruitsflowers','vegetablesfruits','flowers','general','eco'];
+const D=window.PRODUCTS||{};
+const keys=Object.keys(D).sort((a,b)=>{const x=ORDER.indexOf(a),y=ORDER.indexOf(b);return (x<0?99:x)-(y<0?99:y)||a.localeCompare(b)});
+const title=k=>NAMES[k]||k.replace(/[-_]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+const m=document.querySelector('#menu .wrap'),c=document.getElementById('cats'),lb=document.getElementById('lb'),li=lb.querySelector('img');
+if(!keys.length)c.innerHTML='<section><div class="note" style="display:block">No product data found. Run update-products.bat in the website folder, then refresh this page.</div></section>';
+keys.forEach(k=>{
+const t=title(k),f=[].concat(D[k]||[]);
+m.insertAdjacentHTML('beforeend','<a href="#'+k.toLowerCase()+'">'+t+'</a>');
+c.insertAdjacentHTML('beforeend','<section id="'+k.toLowerCase()+'"><h2>'+t+'</h2>'+(INTRO[k]?'<p class="intro">'+INTRO[k]+'</p>':'')+
+(f.length?'<div class="grid">'+f.map((n,i)=>{const s=encodeURI('images/products/'+k+'/'+n);return '<button type="button" class="ph" data-s="'+s+'"><img src="'+s+'" alt="'+t+' photo '+(i+1)+'" loading="lazy"></button>'}).join('')+'</div>':'<div class="note" style="display:block">Photos coming soon.</div>')+
+'<p class="cta"><a class="btn" href="index.html?product='+encodeURIComponent(t)+'#contact">Enquire about '+t+' \u2192</a></p></section>')});
+c.addEventListener('click',e=>{const b=e.target.closest('.ph');if(b){li.src=b.dataset.s;lb.hidden=false}});
+lb.onclick=()=>lb.hidden=true;addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
+const L=[...m.children],S=[...c.children];
+addEventListener('scroll',()=>{let i=0;S.forEach((s,j)=>{if(s.getBoundingClientRect().top<180)i=j});L.forEach((a,j)=>a.classList.toggle('on',i===j))},{passive:true});
+</script>
+</body>
+</html>
